@@ -3,23 +3,23 @@
   "configurations": [
     {
       "type": "java",
-      "name": "CalculatorApp",
+      "name": "BudgetTracker",
       "request": "launch",
-      "mainClass": "CalculatorApp",
+      "mainClass": "BudgetTracker",
       "projectName": "cmp129-week12-lab01"
     },
     {
       "type": "java",
-      "name": "SumCalculator",
+      "name": "BudgetTracker",
       "request": "launch",
-      "mainClass": "SumCalculator",
+      "mainClass": "BudgetTracker",
       "projectName": "cmp129-week12-lab01"
     },
     {
       "type": "java",
       "name": "Run JavaFX Calculator (SDK, no Maven)",
       "request": "launch",
-      "mainClass": "SumCalculator",
+      "mainClass": "BudgetTracker",
       "vmArgs": "--module-path \"C:\\Users\\astudillori.danie\\Downloads\\openjfx-27.0.1_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\" --add-modules javafx.controls"
     }
   ]
