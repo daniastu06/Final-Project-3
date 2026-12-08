@@ -1,5 +1,5 @@
 
-    // One expense: what it was, how much, and what category
+
 public class Transaction {
     private String description;
     private double amount;
@@ -15,7 +15,7 @@ public class Transaction {
     public double getAmount() { return amount; }
     public String getCategory() { return category; }
 
-    // This is the text that shows up in the list
+    
     public String toString() {
         return category + " - " + description + " - $" + amount;
     }

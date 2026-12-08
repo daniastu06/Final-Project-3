@@ -77,7 +77,7 @@ public class BudgetApp extends Application {
              double amount = Double.parseDouble(amountText);
             if (amount <= 0) {
                 display.setText("Amount must be more than 0");
-                return; // stop here
+                return; 
             }
 
            
