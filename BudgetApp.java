@@ -41,7 +41,7 @@ public class BudgetApp extends Application {
         grid.setHgap(10); 
         grid.setVgap(10); 
 
-        //       item                         column  row
+        
         grid.add(new Label("Description:"),   0,      0);
         grid.add(descriptionField,            1,      0);
         grid.add(new Label("Amount:"),        0,      1);
@@ -55,7 +55,7 @@ public class BudgetApp extends Application {
         VBox vbox = new VBox(10, display, grid, new Label("Expenses:"), expenseList);
         vbox.setStyle("-fx-padding: 10;");
 
-        // Set up the Scene and Stage
+       
         Scene scene = new Scene(vbox, 350, 500);
         primaryStage.setScene(scene);
         primaryStage.setTitle("Budget Tracker");
@@ -66,13 +66,15 @@ public class BudgetApp extends Application {
     private void addExpense() {
         try {
             String description = descriptionField.getText();
-            double amount = Double.parseDouble(amountField.getText());
+            String amountText = amountField.getText();
             String category = categoryField.getText();
 
-            if (description.isEmpty() || category.isEmpty()) {
+            if (description.isEmpty() || category.isEmpty() || amountText.isEmpty()) {
                 display.setText("Fill in all the boxes");
-                return; // stop here
+                return;
             }
+
+             double amount = Double.parseDouble(amountText);
             if (amount <= 0) {
                 display.setText("Amount must be more than 0");
                 return; // stop here
@@ -80,7 +82,7 @@ public class BudgetApp extends Application {
 
            
             Transaction t = new Transaction(description, amount, category);
-            expenseList.appendText(t.toString() + "\n"); // "\n" starts a new line
+            expenseList.appendText(t.toString() + "\n"); 
 
            
             total = total + amount;
